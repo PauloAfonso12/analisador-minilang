@@ -1,0 +1,7 @@
+// Declarações simples e expressões aritméticas e lógicas
+int a = 10;
+int b = 3;
+float media = (a + b) / 2;
+bool maior = a > b && !(b == 0);
+float resultado;
+resultado = a * 1.5 + b;

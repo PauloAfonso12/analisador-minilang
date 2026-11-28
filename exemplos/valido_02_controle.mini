@@ -1,0 +1,21 @@
+// Soma dos números pares de 1 a 10, usando while e if / else if / else
+int soma = 0;
+int i = 1;
+while (i <= 10) {
+    if (i % 2 == 0) {
+        soma = soma + i;
+    } else {
+        int impar = i;
+        soma = soma + 0 * impar;
+    }
+    i = i + 1;
+}
+
+bool passou = soma > 20;
+if (passou) {
+    soma = soma - 20;
+} else if (soma == 0) {
+    soma = 1;
+} else {
+    soma = -soma;
+}
